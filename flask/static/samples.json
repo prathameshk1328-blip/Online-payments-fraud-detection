@@ -1,0 +1,52 @@
+[
+    {
+        "step": 1,
+        "type_num": 4,
+        "amount": 181.0,
+        "oldbalanceOrg": 181.0,
+        "newbalanceOrig": 0.0,
+        "oldbalanceDest": 0.0,
+        "newbalanceDest": 0.0,
+        "label": "Fraud (Sample 1)"
+    },
+    {
+        "step": 1,
+        "type_num": 1,
+        "amount": 181.0,
+        "oldbalanceOrg": 181.0,
+        "newbalanceOrig": 0.0,
+        "oldbalanceDest": 21182.0,
+        "newbalanceDest": 0.0,
+        "label": "Fraud (Sample 2)"
+    },
+    {
+        "step": 1,
+        "type_num": 3,
+        "amount": 9839.64,
+        "oldbalanceOrg": 170136.0,
+        "newbalanceOrig": 160296.36,
+        "oldbalanceDest": 0.0,
+        "newbalanceDest": 0.0,
+        "label": "Safe (Sample 1)"
+    },
+    {
+        "step": 1,
+        "type_num": 3,
+        "amount": 1864.28,
+        "oldbalanceOrg": 21249.0,
+        "newbalanceOrig": 19384.72,
+        "oldbalanceDest": 0.0,
+        "newbalanceDest": 0.0,
+        "label": "Safe (Sample 2)"
+    },
+    {
+        "step": 743,
+        "type_num": 1,
+        "amount": 339682.13,
+        "oldbalanceOrg": 339682.13,
+        "newbalanceOrig": 0.0,
+        "oldbalanceDest": 0.0,
+        "newbalanceDest": 339682.13,
+        "label": "Fraud (High Amount)"
+    }
+]
